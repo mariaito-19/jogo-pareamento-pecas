@@ -16,7 +16,7 @@ A demonstração utiliza o arquivo `index.html` e depende da ativação do GitHu
 
 ## ✦ Sobre o projeto
 
-Jogo inspirado em Mahjong Solitaire, desenvolvido em dupla durante o curso. O desafio consiste em selecionar peças livres e formar pares em uma mão de capacidade limitada.
+Jogo inspirado em Mahjong Solitaire, desenvolvido em equipe durante o curso. O desafio consiste em selecionar peças livres e formar pares em uma mão de capacidade limitada.
 
 ## Funcionalidades
 
@@ -33,7 +33,7 @@ Abra [majongCompleto.html](majongCompleto.html) no navegador após baixar ou clo
 
 ## Créditos e estado atual
 
-Projeto acadêmico desenvolvido em dupla. O nome da outra pessoa ainda precisa ser confirmado para completar os créditos. Código original preservado.
+Projeto acadêmico desenvolvido por Maria Fernanda Ito, Thiago, Kalel e Jonas. Código original preservado.
 
 ---
 
