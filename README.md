@@ -1,28 +1,38 @@
-![Mahjong da Mão](assets/banner.svg)
+<div align="center">
 
-# Mahjong da Mão
+<img src="assets/portfolio-banner.svg" width="100%" alt="Mahjong da Mão — Jogo de pareamento de peças" />
 
-<p>
-  <img src="https://img.shields.io/badge/HTML-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-101827?style=for-the-badge&amp;labelColor=080c16&amp;color=173865" alt="JavaScript" />
-</p>
+<img src="https://img.shields.io/badge/Projeto-COTUCA-53658F?style=for-the-badge" alt="Projeto acadêmico"/>
 
-Jogo de pareamento de peças inspirado em Mahjong Solitaire, com mão limitada, níveis, dicas e efeitos sonoros. Desenvolvido em dupla durante o curso.
+<img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML · CSS · JavaScript"/>
 
-## O que explorar
+</div>
 
-- Seleção de peças livres no tabuleiro.
-- Formação de pares na mão.
-- Progressão por níveis, dicas e reinício.
-- Feedback visual e sonoro.
+## Visão geral
 
-## Como executar e limitações
+Jogo inspirado em Mahjong Solitaire, desenvolvido em dupla durante o curso. O desafio consiste em selecionar peças livres e formar pares em uma mão de capacidade limitada.
 
-Abra `majongCompleto.html` no navegador. Projeto em dupla; falta confirmar o nome da outra pessoa para completar os créditos.
+## Funcionalidades
 
-Código preservado conforme o arquivo enviado.
+| Recurso | Descrição |
+| --- | --- |
+| Tabuleiro | Seleção de peças livres |
+| Mão | Formação de pares com espaço limitado |
+| Níveis | Progressão, dicas e reinício |
+| Feedback | Efeitos visuais e sonoros |
+
+## Como jogar
+
+Abra [majongCompleto.html](majongCompleto.html) no navegador após baixar ou clonar o repositório.
+
+## Créditos e estado atual
+
+Projeto acadêmico desenvolvido em dupla. O nome da outra pessoa ainda precisa ser confirmado para completar os créditos. Código original preservado.
 
 ---
 
-<p align="center"><a href="https://github.com/mariaito-19">← Voltar ao perfil</a> · <b>Maria Fernanda Ito</b> · Aprendizado em prática</p>
+<div align="center">
+
+[← Voltar ao portfólio](https://github.com/mariaito-19) · [Currículos](https://github.com/mariaito-19/curriculo)
+
+</div>
